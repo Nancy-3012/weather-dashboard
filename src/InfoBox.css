@@ -1,0 +1,60 @@
+.InfoBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.mainBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #f0f4c3);
+  min-height: 100vh;
+}
+
+/* Add styles for weather card */
+.cardContainer {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weatherCard:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Typography improvements */
+.weatherCard p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #2e2e2e;
+}
+
+.weatherCard h5 {
+  font-weight: 600;
+  color: #0d47a1;
+}
+
+/* Background classes for weather */
+.hotBackground {
+  background: url('https://images.unsplash.com/photo-1504370805625-d32c54b16100') no-repeat center center / cover;
+}
+
+.coldBackground {
+  background: url('https://images.unsplash.com/photo-1612208695882-02f2322b7fee') no-repeat center center / cover;
+}
+
+.rainBackground {
+  background: url('https://images.unsplash.com/photo-1583054994298-cc68ddaca862') no-repeat center center / cover;
+}
+
+.defaultBackground {
+  background: url('https://images.unsplash.com/photo-1680352267694-a7fd4c33d4e1') no-repeat center center / cover;
+}
+
+.mainBox {
+  transition: background-image 0.6s ease-in-out;
+}
